@@ -1,0 +1,7 @@
+ultralytics>=8.0.0        # YOLOv8
+torch>=2.0.0              # PyTorch backend for YOLO
+torchvision>=0.17.0       # For image handling
+Pillow>=9.0.0             # Image open/save
+streamlit>=1.25.0         # Web app interface
+mlflow>=2.5.0             # Optional: experiment tracking
+numpy>=1.24.0             # YOLO uses numpy internally
